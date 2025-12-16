@@ -1,0 +1,72 @@
+
+*{
+
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1320px;
+    height: 100vh;
+    padding: 0 100px;
+    margin: 0 auto;
+}
+.card_part_start span{
+    color: green;
+    font-size: 40px;
+    
+}
+.main_row{
+    padding: 100px;
+}
+
+.main_row h1{
+    font-size: 30px;
+    font-weight: 600;
+    color: green;
+    text-align: center;
+    -webkit-text-stroke-color: aqua;
+    
+}
+.line{
+      width: 80px;
+    height: 8px;
+    background: pink;
+    position: relative;
+    
+}
+.line span{
+    height: 8px;
+    background-color: green;
+    width: 8px;
+    display: inline-block;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-80px);
+}
+
+.card_part_start{
+    width: 300px;
+    
+    background:#D6F4ED;
+    border: .3px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: all linear .3s;
+}
+.card_part_start h2{
+    padding: 20px 0;
+}
+.card_part_start :hover{
+    color: #ffffff;
+    background: black;
+    
+}
